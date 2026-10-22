@@ -1518,6 +1518,12 @@ footer {
 /* Glowing Academic Score */
 .academic-score-wrapper {
     flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    min-width: 145px;
 }
 
 .academic-score {
@@ -1525,8 +1531,8 @@ footer {
     border: 1px solid rgba(212, 175, 55, 0.25);
     color: var(--accent);
     font-weight: 700;
-    font-size: 1.1rem;
-    padding: 0.7rem 1.3rem;
+    font-size: 1.05rem;
+    padding: 0.6rem 1.2rem;
     border-radius: 12px;
     box-shadow: 0 0 15px rgba(212, 175, 55, 0.12),
         inset 0 0 10px rgba(212, 175, 55, 0.03);
@@ -1534,6 +1540,8 @@ footer {
     font-family: 'Outfit', sans-serif;
     letter-spacing: 0.5px;
     transition: all 0.3s ease;
+    text-align: center;
+    width: 100%;
 }
 
 .timeline-item:hover .academic-score {
@@ -1542,6 +1550,36 @@ footer {
     box-shadow: 0 0 25px rgba(212, 175, 55, 0.3),
         inset 0 0 10px rgba(212, 175, 55, 0.1);
     text-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+}
+
+.academic-score-sub {
+    font-size: 0.72rem;
+    font-family: var(--font-mono);
+    color: var(--primary);
+    background: rgba(0, 242, 254, 0.06);
+    border: 1px solid rgba(0, 242, 254, 0.25);
+    padding: 0.25rem 0.65rem;
+    border-radius: 8px;
+    letter-spacing: 0.5px;
+    text-align: center;
+    white-space: nowrap;
+    text-transform: uppercase;
+    font-weight: 600;
+    width: 100%;
+    box-shadow: 0 0 10px rgba(0, 242, 254, 0.08);
+}
+
+.timeline-batch-badge {
+    display: inline-flex;
+    align-items: center;
+    font-size: 0.74rem;
+    font-family: var(--font-mono);
+    color: var(--accent);
+    background: rgba(0, 255, 196, 0.06);
+    border: 1px solid rgba(0, 255, 196, 0.2);
+    padding: 0.2rem 0.6rem;
+    border-radius: 6px;
+    letter-spacing: 0.5px;
 }
 
 /* Responsive adjustments */
@@ -2402,8 +2440,8 @@ footer {
 .top-status-bar {
     position: fixed;
     top: 0;
-    left: 80px;
-    width: calc(100% - 80px);
+    left: 86px;
+    width: calc(100% - 86px);
     height: 30px;
     background-color: rgba(2, 4, 10, 0.85);
     border-bottom: 1px solid var(--card-border);
@@ -2450,12 +2488,12 @@ footer {
     color: var(--primary);
 }
 
-/* Left Sidebar Navigation */
+/* Left Sidebar Navigation — Spacious, Perfectly Aligned, Cyber Aesthetic */
 .sidebar-nav {
     position: fixed;
     top: 0;
     left: 0;
-    width: 80px;
+    width: 86px;
     height: 100vh;
     background-color: var(--nav-bg);
     border-right: 1px solid var(--nav-border);
@@ -2465,89 +2503,144 @@ footer {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 2rem 0;
+    padding: 1rem 0 0.8rem;
     justify-content: space-between;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    box-sizing: border-box;
     transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
+.sidebar-nav::-webkit-scrollbar {
+    display: none;
+}
+
 .sidebar-brand {
-    font-size: 2rem;
-    font-weight: 800;
-    font-family: 'Outfit', sans-serif;
+    margin-bottom: 0.3rem;
+    flex-shrink: 0;
 }
 
-.sidebar-brand a {
-    text-decoration: none;
+.brand-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    font-size: 1.3rem;
     color: var(--text-main);
+    transition: all 0.3s ease;
+    text-decoration: none;
 }
 
-.sidebar-brand span {
-    color: var(--primary);
-    text-shadow: 0 0 10px var(--primary);
+.brand-logo:hover {
+    border-color: var(--primary);
+    box-shadow: 0 0 15px var(--primary-glow);
+    transform: scale(1.04);
 }
 
 .sidebar-links {
     list-style: none;
     display: flex;
     flex-direction: column;
-    gap: 1.8rem;
-    width: 100%;
+    justify-content: space-evenly;
     align-items: center;
+    width: 100%;
+    flex: 1;
+    min-height: 0;
+    gap: clamp(0.35rem, 1.1vh, 0.85rem);
+    padding: 0.2rem 0;
+    margin: 0;
 }
 
 .sidebar-links li {
     width: 100%;
     display: flex;
     justify-content: center;
+    align-items: center;
     position: relative;
 }
 
 .sidebar-links a {
-    width: 50px;
-    height: 50px;
-    border-radius: 12px;
-    border: 1px solid rgba(255, 255, 255, 0.03);
-    background: rgba(255, 255, 255, 0.01);
-    color: var(--text-muted);
+    width: 74px;
+    height: clamp(50px, 6.2vh, 58px);
+    border-radius: 10px;
+    border: 1.5px solid transparent;
+    background: transparent;
+    color: #8fa0b5;
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
-    font-size: 1.25rem;
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
     text-decoration: none;
+    position: relative;
+    padding: 4px 2px;
+    box-sizing: border-box;
 }
 
-.sidebar-links a:hover,
-.sidebar-links a.active {
-    color: var(--primary);
-    border-color: var(--primary);
-    background: var(--primary-glow);
-    box-shadow: 0 0 15px var(--primary-glow);
-    transform: scale(1.08);
+.sidebar-links a i {
+    font-size: 1.18rem;
+    color: #8fa0b5;
+    transition: all 0.25s ease;
+    margin-bottom: 4px;
+    line-height: 1;
 }
 
-/* Tooltip text */
 .sidebar-links a .nav-label {
-    position: absolute;
-    left: 90px;
-    background: rgba(6, 9, 22, 0.95);
-    border: 1px solid var(--primary-glow);
-    color: var(--text-main);
-    padding: 0.5rem 1rem;
-    border-radius: 6px;
-    font-size: 0.8rem;
-    font-family: var(--font-mono);
+    position: static !important;
+    opacity: 1 !important;
+    transform: none !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    font-family: 'Share Tech Mono', var(--font-mono);
+    font-size: 0.58rem;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+    color: #8fa0b5;
+    text-transform: uppercase;
+    pointer-events: auto !important;
+    transition: color 0.25s ease, text-shadow 0.25s ease;
+    line-height: 1.1;
+    display: block !important;
     white-space: nowrap;
-    opacity: 0;
-    transform: translateX(-15px);
-    pointer-events: none;
-    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    width: 100%;
 }
 
+.sidebar-links a:hover {
+    border-color: rgba(0, 242, 254, 0.3);
+    background: rgba(0, 242, 254, 0.05);
+}
+
+.sidebar-links a:hover i,
 .sidebar-links a:hover .nav-label {
-    opacity: 1;
-    transform: translateX(0);
+    color: var(--primary) !important;
+    text-shadow: 0 0 8px rgba(0, 242, 254, 0.5);
+}
+
+/* Active State matching user's reference design */
+.sidebar-links a.active {
+    border: 1.5px solid #00ffc4 !important;
+    background: rgba(0, 255, 196, 0.08) !important;
+    box-shadow: 0 0 16px rgba(0, 255, 196, 0.22), inset 0 0 10px rgba(0, 255, 196, 0.08) !important;
+    transform: none !important;
+}
+
+.sidebar-links a.active i {
+    color: #00ffc4 !important;
+    filter: drop-shadow(0 0 8px rgba(0, 255, 196, 0.7));
+}
+
+.sidebar-links a.active .nav-label {
+    color: #00ffc4 !important;
+    text-shadow: 0 0 8px rgba(0, 255, 196, 0.7);
 }
 
 .sidebar-mobile-toggle {
@@ -2944,16 +3037,7 @@ section.enter-right {
     pointer-events: none;
 }
 
-/* ==========================================================================
-   15. SIDEBAR TOOLTIP GLOW ON HOVER
-   ========================================================================== */
-.sidebar-links a:hover .nav-label {
-    opacity: 1;
-    transform: translateX(0);
-    border-color: var(--primary);
-    box-shadow: 0 0 15px var(--primary-glow);
-    text-shadow: 0 0 8px var(--primary);
-}
+/* 15. SIDEBAR TOOLTIP GLOW ON HOVER (Integrated labels) */
 
 /* ==========================================================================
    16. SKILL INVENTORY 4x4 GRID STYLING
@@ -3670,6 +3754,59 @@ section.enter-right {
     color: #f59e0b !important;
 }
 
+.spring-box {
+    color: #6db33f !important;
+}
+
+.mern-box {
+    color: #00ed64 !important;
+}
+
+.agents-box {
+    color: #00f2fe !important;
+}
+
+.data-box {
+    color: #f59e0b !important;
+}
+
+.docker-box {
+    color: #2496ed !important;
+}
+
+/* Project Ongoing Badge */
+.project-status-badge {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+}
+
+.project-status-badge.ongoing {
+    background: rgba(0, 255, 196, 0.08);
+    color: var(--accent);
+    border: 1px solid rgba(0, 255, 196, 0.3);
+}
+
+.project-status-badge.ongoing .pulse-dot-small {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: var(--accent);
+    box-shadow: 0 0 6px var(--accent);
+    animation: badgePulse 1.8s infinite ease-in-out;
+}
+
+@keyframes badgePulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.4; transform: scale(0.8); }
+}
+
 /* Custom Reticle Cursor Upgrade */
 #custom-cursor {
     width: 6px;
@@ -3892,38 +4029,7 @@ section.enter-right {
     filter: drop-shadow(0 0 5px var(--primary));
 }
 
-/* Nav Link Hover & Active Indicators */
-.sidebar-links a {
-    position: relative;
-    overflow: hidden;
-}
-
-.sidebar-links a::before {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 1px;
-    background: linear-gradient(90deg, transparent, var(--accent), transparent);
-    transform: translateX(-100%);
-    transition: transform 0.4s;
-}
-
-.sidebar-links a:hover::before {
-    transform: translateX(0);
-}
-
-.sidebar-links a:hover {
-    color: var(--primary) !important;
-    text-shadow: 0 0 8px rgba(0, 242, 254, 0.4);
-}
-
-.sidebar-links a.active {
-    box-shadow: inset 0 0 10px rgba(0, 242, 254, 0.1);
-    border-left: 2px solid var(--accent);
-    color: #ffffff !important;
-}
+/* Nav Link Hover & Active Indicators handled in main sidebar definition */
 
 /* Machine Button controls & Ripple */
 .btn {

@@ -1,5 +1,67 @@
 [
   {
+    "name": "RazorMind",
+    "description": "An AI-powered payment intelligence platform designed to help payment businesses understand transaction failures, identify major failure causes, estimate recoverable revenue, forecast future revenue, detect anomalies, and interact with the analytics system through a natural-language AI assistant.",
+    "technologies": ["React.js", "Python", "FastAPI", "Scikit-learn"],
+    "github_url": "https://github.com/pearlnaveen/RazorMind",
+    "role": "Lead Developer",
+    "highlights": [
+      "Implemented payment failure root-cause analysis and anomaly detection.",
+      "Engineered recovery prediction and future revenue forecasting algorithms.",
+      "Integrated natural-language AI assistant for interactive conversational analytics."
+    ]
+  },
+  {
+    "name": "AI Landslide Monitoring System",
+    "description": "Developed an AI-powered landslide monitoring system for Northeast India using machine learning models such as XGBoost and LightGBM, GIS-based susceptibility mapping, and SHAP explainability. Integrates environmental and geospatial data to identify high-risk zones and support early warning disaster preparedness.",
+    "technologies": ["Python", "FastAPI", "XGBoost", "LightGBM", "Scikit-learn", "SHAP", "GIS", "React.js"],
+    "github_url": "https://github.com/pearlnaveen/Land-slide-monitoring-system-for-NER",
+    "role": "ML Engineer & Developer",
+    "highlights": [
+      "Developed ML models (XGBoost, LightGBM) for landslide susceptibility and risk prediction.",
+      "Generated GIS-based spatial vulnerability mappings for Northeast India terrain.",
+      "Implemented SHAP-based model interpretability to explain environmental risk factors."
+    ]
+  },
+  {
+    "name": "Ledger — Expense Tracker & Budget System",
+    "description": "A full-stack, elegant expense tracking and personal budget management application featuring vintage ledger aesthetics, real-time monthly budget tracking, visual category analytics, custom filtering & sorting, modal entry editing, and CSV report export.",
+    "technologies": ["Node.js", "Express.js", "JavaScript", "HTML", "CSS", "JSON", "REST APIs", "Docker"],
+    "github_url": "https://github.com/pearlnaveen/expense-tracker-system",
+    "role": "Full Stack Developer",
+    "highlights": [
+      "Built full expense CRUD operations and real-time monthly budget monitoring.",
+      "Implemented interactive category-wise analytics visualizations and filtering.",
+      "Packaged and containerized entire application with Docker for seamless deployment."
+    ]
+  },
+  {
+    "name": "Intelligent Campus Assistant",
+    "description": "An intelligent, dual-mode conversational AI assistant and RAG-grounded query router for National Engineering College (NEC). Seamlessly serves public visitors (admissions, campus facilities, placements, regulations) and authenticated campus members (attendance, internal marks, exam results, academic records) with bilingual support in English, Tamil, and Tanglish.",
+    "technologies": ["React", "Node.js", "Express.js", "MySQL", "RAG", "NLP", "JWT", "Web Speech API"],
+    "github_url": "ongoing",
+    "status": "Ongoing",
+    "role": "AI & Full Stack Developer",
+    "highlights": [
+      "Architected dual-mode assistant with four specialized AI personas.",
+      "Engineered hybrid RAG pipeline with bilingual Tamil and Tanglish natural language processing.",
+      "Integrated Web Speech API for voice queries and secure JWT-gated MySQL access for student academic records."
+    ]
+  },
+  {
+    "name": "Leo – Local AI Assistant Using Ollama",
+    "description": "Developed an AI-powered chatbot using Ollama and a locally hosted Large Language Model (LLM) to provide intelligent, context-aware assistance for a wide range of user queries. Designed to answer questions, explain concepts, generate content, and support everyday tasks entirely through local inference without relying on external web services.",
+    "technologies": ["Python", "Ollama", "LLM", "FastAPI", "React"],
+    "github_url": "ongoing",
+    "status": "Ongoing",
+    "role": "AI Developer",
+    "highlights": [
+      "Implemented local offline inference using Ollama and open-weight Large Language Models.",
+      "Developed context-aware multi-turn conversation memory and prompt engineering pipelines.",
+      "Built low-latency FastAPI backend and responsive React frontend for local workflow assistance."
+    ]
+  },
+  {
     "name": "driftRL",
     "description": "A Reinforcement Learning-based system that automatically handles data drift in datasets by removing missing, duplicate, and invalid data blocks dynamically.",
     "technologies": ["Python", "Machine Learning", "Docker", "Reinforcement Learning"],

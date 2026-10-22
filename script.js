@@ -974,22 +974,22 @@ const ChatbotDatabase = {
     },
     about: {
         keywords: ["about", "who are you", "who is", "profile", "bio", "details", "naveen", "muthu"],
-        response: "Muthu Naveen N is an aspiring Software Engineer & AI Enthusiast based in Tirunelveli, India. Specializing in C/C++, Java, Python, and Spring Boot backend engineering, he aims to develop intelligent, scalable systems. He holds an 8.16 CGPA in Computer Science at National Engineering College.",
+        response: "Muthu Naveen N is an aspiring Software Engineer & AI Enthusiast based in Tirunelveli, India. Specializing in C/C++, Java, Python, SpringBoot, MERN development, and AI Agents, he aims to develop intelligent, scalable systems. He holds an 8.22 CGPA (upto 4th sem) in Computer Science at National Engineering College.",
         action: null
     },
     skills: {
-        keywords: ["skill", "skills", "tech", "stack", "languages", "programming", "python", "java", "c++", "c", "node", "git", "github", "dbms", "communication", "ml", "machine learning", "dsa", "problem solving"],
-        response: "Naveen's technical matrices include:\n- **Languages**: C, C++, Java, Python\n- **Development**: Node, Git & GitHub, DBMS\n- **Core Competencies**: Machine Learning, Data Structure, Technical Communication, and Advanced Problem Solving.\n\nI am navigating you to the Skills section to view the inventory panels.",
+        keywords: ["skill", "skills", "tech", "stack", "languages", "programming", "python", "java", "c++", "c", "springboot", "mern", "react", "node", "docker", "git", "github", "dbms", "ai agents", "agents", "data analysis", "communication", "ml", "machine learning", "dsa", "problem solving"],
+        response: "Naveen's technical matrices include:\n- **Languages**: C, C++, Java, Python\n- **Frameworks & Full Stack**: SpringBoot, MERN Stack (React, Node.js), Express\n- **DevOps & Data**: Docker, Git & GitHub, DBMS, MySQL\n- **AI & Analytics**: AI Agents, Machine Learning, Data Analysis, Data Structure, and Advanced Problem Solving.\n\nI am navigating you to the Skills section to view the inventory panels.",
         action: "scroll_skills"
     },
     projects: {
-        keywords: ["project", "projects", "work", "portfolio", "code", "github", "drift", "rl", "log", "monitor", "booking", "management"],
-        response: "Naveen's primary projects are:\n1. **driftRL**: Reinforcement Learning platform designed to handle data drift in datasets dynamically.\n2. **Machine Log Monitor**: Full-stack Spring Boot REST tracker for server logs and health.\n3. **Tour Booking Manager**: C++ console software using core OOP design principles.\n\nType 'github' to view the code on his profile, or I can scroll you to the Projects grid.",
+        keywords: ["project", "projects", "work", "portfolio", "code", "github", "razormind", "landslide", "ledger", "expense", "campus", "leo", "ollama", "drift", "rl", "log", "monitor", "booking", "management"],
+        response: "Naveen's primary projects are:\n1. **RazorMind**: AI-powered payment intelligence & failure recovery analytics (React, FastAPI, Scikit-learn).\n2. **AI Landslide Monitoring System**: GIS-based susceptibility & risk prediction with XGBoost, LightGBM & SHAP.\n3. **Ledger**: Full-stack vintage expense tracker & budget analytics (Node.js, Express, Docker).\n4. **Intelligent Campus Assistant** *(Ongoing)*: Dual-mode trilingual RAG query router for NEC college.\n5. **Leo** *(Ongoing)*: Local offline AI assistant using Ollama and local LLMs.\n6. **driftRL**: Reinforcement Learning platform for dynamic data drift cleaning.\n7. **Machine Log Monitor**: Spring Boot REST tracker for server logs and health.\n8. **Tour Booking Manager**: C++ console system applying core OOP principles.\n\nI am navigating your console to the Projects grid.",
         action: "scroll_projects"
     },
     education: {
-        keywords: ["education", "academic", "college", "school", "cgpa", "marks", "grade", "gpa", "b.e", "degree", "nec"],
-        response: "Academic records log:\n- **B.E. Computer Science & Engineering**: National Engineering College (CGPA: 8.16 / 10)\n- **Higher Secondary (12th Grade)**: St. John's Matric Hr Sec School (Score: 87.16%)\n- **Secondary (10th Grade)**: St. John's Matric Hr Sec School (Score: 92.4%)",
+        keywords: ["education", "academic", "college", "school", "cgpa", "marks", "grade", "gpa", "b.e", "degree", "nec", "passing", "2028", "2024", "2022"],
+        response: "Academic records log:\n- **B.E. Computer Science & Engineering**: National Engineering College (CGPA: 8.22 (upto 4th sem) | Year of Passing: 2028)\n- **Higher Secondary (12th Grade)**: St. John's Matric Hr Sec School (Score: 87.16% | Year of Passing: 2024)\n- **Secondary (10th Grade)**: St. John's Matric Hr Sec School (Score: 92.4% | Year of Passing: 2022)",
         action: "scroll_education"
     },
     certifications: {
@@ -998,8 +998,8 @@ const ChatbotDatabase = {
         action: "scroll_certifications"
     },
     powerups: {
-        keywords: ["powerup", "powerups", "ai tools", "chatgpt", "gemini", "claude", "grok", "perplexity", "replit", "antigravity", "openai", "perplexity", "tool", "tools"],
-        response: "Naveen actively employs these **AI Powerups**:\n- **ChatGPT**: OpenAI engine for logical reasoning and debugging.\n- **Gemini**: Google core for multi-modal context mapping.\n- **Claude**: Anthropic system for analysis and documentation synthesis.\n- **Grok**: xAI matrix for real-time querying.\n- **Anti Gravity**: DeepMind agentic SDK.\n- **Replit**: Sandbox sandbox for quick compilation.\n- **Perplexity**: Research search matrix.\n\nI will redirect your console to the AI Powerups matrix panel.",
+        keywords: ["powerup", "powerups", "ai tools", "chatgpt", "gemini", "claude", "grok", "codex", "perplexity", "replit", "antigravity", "openai", "tool", "tools"],
+        response: "Naveen actively employs these **AI Powerups**:\n- **ChatGPT**: OpenAI engine for logical reasoning and debugging.\n- **Codex**: OpenAI code synthesis & autonomous script compilation engine.\n- **Gemini**: Google core for multi-modal context mapping.\n- **Claude**: Anthropic system for analysis and documentation synthesis.\n- **Grok**: xAI matrix for real-time querying.\n- **Anti Gravity**: DeepMind agentic SDK.\n- **Replit**: Sandbox for quick compilation.\n- **Perplexity**: Research search matrix.\n\nI will redirect your console to the AI Powerups matrix panel.",
         action: "scroll_powerups"
     },
     capabilities: {

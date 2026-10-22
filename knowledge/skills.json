@@ -6,14 +6,42 @@
     { "name": "Python", "proficiency": "80%", "level": "Advanced" }
   ],
   "development": [
+    { "name": "SpringBoot", "proficiency": "80%", "level": "Advanced" },
+    { "name": "MERN Web Development", "proficiency": "75%", "level": "Intermediate" },
     { "name": "Node", "proficiency": "70%", "level": "Intermediate" },
     { "name": "Git GitHub", "proficiency": "80%", "level": "Advanced" },
-    { "name": "DBMS", "proficiency": "80%", "level": "Advanced" }
+    { "name": "DBMS", "proficiency": "80%", "level": "Advanced" },
+    { "name": "Docker", "proficiency": "80%", "level": "Advanced" }
+  ],
+  "backend_and_devops": [
+    { "name": "SpringBoot", "proficiency": "80%", "level": "Advanced" },
+    { "name": "MERN Web Development", "proficiency": "75%", "level": "Intermediate" },
+    { "name": "Node", "proficiency": "70%", "level": "Intermediate" },
+    { "name": "Git GitHub", "proficiency": "80%", "level": "Advanced" },
+    { "name": "DBMS", "proficiency": "80%", "level": "Advanced" },
+    { "name": "Docker", "proficiency": "80%", "level": "Advanced" }
   ],
   "core_competencies": [
-    { "name": "Machine Learning", "proficiency": "65%", "level": "Intermediate" },
+    { "name": "AI Agents", "proficiency": "85%", "level": "Advanced" },
+    { "name": "Machine Learning", "proficiency": "75%", "level": "Intermediate" },
+    { "name": "Data Analysis", "proficiency": "80%", "level": "Advanced" },
     { "name": "Data Structure", "proficiency": "80%", "level": "Advanced" },
     { "name": "Communication", "proficiency": "90%", "level": "Expert" },
     { "name": "Problem Solving", "proficiency": "85%", "level": "Advanced" }
+  ],
+  "ai_ml_core_cs": [
+    { "name": "AI Agents", "proficiency": "85%", "level": "Advanced" },
+    { "name": "Machine Learning", "proficiency": "75%", "level": "Intermediate" },
+    { "name": "Data Analysis", "proficiency": "80%", "level": "Advanced" },
+    { "name": "Data Structure", "proficiency": "80%", "level": "Advanced" },
+    { "name": "Communication", "proficiency": "90%", "level": "Expert" },
+    { "name": "Problem Solving", "proficiency": "85%", "level": "Advanced" }
+  ],
+  "areas_of_interest": [
+    "Artificial Intelligence",
+    "Machine Learning & Data Analysis",
+    "AI Agents & Autonomous Workflows",
+    "SpringBoot & MERN Full Stack Development",
+    "Data Structures & Algorithms"
   ]
 }
